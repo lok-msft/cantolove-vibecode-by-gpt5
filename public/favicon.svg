@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff5fa2"/>
+      <stop offset="1" stop-color="#8cf3ff"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <circle cx="64" cy="64" r="60" fill="url(#g)" opacity="0.3"/>
+    <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="52" font-family="Segoe UI Emoji">🍡</text>
+  </g>
+</svg>
